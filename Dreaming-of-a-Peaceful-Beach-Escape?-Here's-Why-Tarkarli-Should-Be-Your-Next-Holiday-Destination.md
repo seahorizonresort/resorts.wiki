@@ -18,10 +18,15 @@ If you enjoy adventure, Tarkarli will not disappoint you. The destination is par
 Some exciting activities you can enjoy include:
 
 **• Scuba Diving:** Explore underwater marine life and experience the beauty beneath the sea.
+
 **• Snorkelling:** Discover colourful marine environments in suitable coastal locations.
+
 **• Parasailing:** Enjoy spectacular aerial views of the coastline.
+
 **• Jet Skiing:** Experience an exciting ride across the water.
+
 **• Banana Boat Rides:** Enjoy a fun-filled activity with friends and family.
+
 **• Dolphin-Watching Trips:** Explore the surrounding waters on a boat excursion.
 
 Whether you are an adventure enthusiast or trying water sports for the first time, these activities can make your Tarkarli holiday more exciting.
@@ -37,8 +42,11 @@ Located on an island near Malvan, the fort offers a fascinating glimpse into Mah
 You can also explore nearby destinations such as:
 
 **• Devbagh Beach:** Known for its peaceful coastal atmosphere and scenic surroundings.
+
 **• Bhogwe Beach:** A beautiful destination for travellers seeking a quieter beach experience.
+
 **• Malvan:** Popular for its local markets, seafood, and traditional coastal culture.
+
 **• Tsarli's nearby coastal villages:** Explore local fishing communities and experience the charm of the Konkan lifestyle.
 
 Combining these attractions with your beach holiday can make your trip even more memorable.
@@ -49,12 +57,12 @@ A trip to Tarkarli is incomplete without experiencing the delicious local cuisin
 The Konkan region is famous for its fresh seafood, coconut-based curries, aromatic spices, and traditional Malvani preparations.
 Some popular dishes worth trying include:
 
-• Malvani fish curry
-• Prawns fry
-• Surmai fry
-• Kombdi vade
-• Sol kadhi
-• Traditional Konkani vegetarian thali
+* Malvani fish curry
+* Prawns fry
+* Surmai fry
+* Kombdi vade
+* Sol kadhi
+* Traditional Konkani vegetarian thali
 
 If you love seafood, you will enjoy the variety of freshly prepared coastal dishes. Vegetarian travellers can also explore delicious local meals featuring rice, coconut, seasonal vegetables, and traditional spices.
 
